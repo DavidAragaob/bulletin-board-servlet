@@ -1,5 +1,20 @@
-/target
-/bin
+# Build
+*.class
+*.war
+*.ear
+
+# IDE
 /.idea
 /.settings
 *.iml
+*.classpath
+*.project
+
+# OS
+.DS_Store
+
+# Libraries
+WEB-INF/lib/
+
+# Logs
+*.log
